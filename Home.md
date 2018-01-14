@@ -1,7 +1,5 @@
 Welcome to the EASY-APRS wiki!
 
-![](https://raw.githubusercontent.com/ayasystems/EASY-APRS/master/images/espeasy_1.jpeg)
-
-![](https://raw.githubusercontent.com/ayasystems/EASY-APRS/master/images/espeasy_2.jpeg)
+![](EASY-APRS/image/espeasy_1.jpeg) ![](EASY-APRS/image/espeasy_2.jpeg)
 
 
